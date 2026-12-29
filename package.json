@@ -1,6 +1,6 @@
 {
   "name": "rosetta-icons",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "One icon name, every library: a translation table between SF Symbols, Material Symbols, Lucide and Heroicons",
   "license": "MIT",
   "repository": "github:arfct/rosetta-icons",
